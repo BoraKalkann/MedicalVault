@@ -24,7 +24,7 @@ fn copy_blocklists() {
     }
     if missing.iter().any(|name| *name != "test.txt") {
         println!(
-            "cargo:warning=Küfür listeleri eksik ({}): asistan adı filtresi bu derlemede kapalı. Bkz. src-tauri/src/blocklist/KAYNAK.md",
+            "cargo:warning=Küfür listeleri eksik ({}): asistan adı filtresi bu derlemede kapalı.",
             missing.join(", ")
         );
     }
