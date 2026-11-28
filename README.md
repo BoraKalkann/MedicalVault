@@ -33,14 +33,7 @@ npm run tauri build
 python dagitim/paketle.py [çıktı klasörü]
 ```
 
-## Asistan adı filtresi
-
-Asistana verilen ismi denetleyen küfür listeleri repoda yok. Listeler olmadan uygulama derlenir,
-ama filtre kapalıdır. Nasıl ekleneceği: [src-tauri/src/blocklist/KAYNAK.md](src-tauri/src/blocklist/KAYNAK.md)
-
 ## Lisans
 
 [PolyForm Noncommercial 1.0.0](LICENSE): kişisel ve ticari olmayan amaçla kullanılabilir,
 değiştirilip paylaşılabilir; satış ve ticari kullanım serbest değildir. Ticari kullanım için izin isteyin.
-
-Küfür listeleri (LDNOOBW) bu lisansa dahil değildir; CC BY 4.0.
